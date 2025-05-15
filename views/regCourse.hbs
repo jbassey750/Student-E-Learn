@@ -1,0 +1,70 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-Learning Dashboard</title>
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="stylesheet" href="/css/table.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="logo">
+          <h2>E-Learning</h2>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="/instructor/{{id}}" class="active">Dashboard</a></li>
+            <li><a href="/registered-student/{{id}}">Registed Student</a></li>
+            <li><a href="/Course/{{id}}">Registed Course</a></li>
+          </ul>
+        </nav>
+      </aside>
+
+      <!-- Main Content -->
+      <main>
+        <header>
+          <h1>Welcome back, Admin!</h1>
+          <div class="user-profile">
+            <img src="https://via.placeholder.com/50" alt="User" />
+            <div>
+              <span>{{name}}</span>
+              <br />
+              <span>{{id}}</span>
+            </div>
+          </div>
+        </header>
+
+        {{! Student registration }}
+        <table>
+          <caption>Courses Data</caption>
+          <thead>
+            <tr>
+              <th>Couser ID</th>
+              <th>Name</th>
+              <th>Email</th>
+              <th>Registration Number</th>
+              <th>courseCode</th>
+              <th>duration</th>
+            </tr>
+          </thead>
+          <tbody>
+            {{#each course}}
+                <tr>
+                    <td>{{_id}}</td>
+                    <td>{{name}}</td>
+                    <td>{{email}}</td>
+                    <td>{{registrationNumber}}</td>
+                    <td>{{courseCode}}</td>
+                    <td>{{duration}}</td>
+                </tr>
+            {{/each}}
+            
+          </tbody>
+        </table>
+
+      </main>
+    </div>
+  </body>
+</html>

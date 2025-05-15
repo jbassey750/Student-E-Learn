@@ -1,0 +1,78 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-Learning Dashboard</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="logo">
+          <h2>E-Learning</h2>
+        </div>
+        <nav>
+           <ul>
+            <li><a href="/dashboard/{{id}}" class="active">Dashboard</a></li>
+            <li><a href="/course/{{id}}">Courses</a></li>
+            <li><a href="/enrollment/{{id}}">Enroll</a></li>
+            <li><a href="/course/registration/{{id}}">Course Registraion</a></li>
+          </ul>
+        </nav>
+      </aside>
+
+      <!-- Main Content -->
+      <main>
+        <header>
+          <h1>Welcome back, Student!</h1>
+          <div class="user-profile">
+            <img src="https://via.placeholder.com/50" alt="User" />
+             <div>
+              <span>{{name}}</span>
+              <br>
+              <span>{{id}}</span>
+            </div>
+          </div>
+        </header>
+
+        {{! course registration }}
+        <div>
+          <div class="form-container">
+            <form action="/enroll" method="post">
+              <h2>enroll Registration</h2>
+
+              <!-- Personal Information Section -->
+              <div class="form-group">
+                <label for="name">Student ID</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="student"
+                  value="{{id}}"
+                  placeholder="Enter your name"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="email">Course ID</label>
+                <input
+                  type="text"
+                  id="email"
+                  name="course"
+                  placeholder="Enter your email"
+                  required
+                />
+              </div>
+
+              <!-- Submit Button -->
+              <button type="submit">Register</button>
+            </form>
+          </div>
+        </div>
+
+      </main>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,124 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-Learning Dashboard</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="logo">
+          <h2>E-Learning</h2>
+        </div>
+        <nav>
+         <ul>
+            <li><a href="/dashboard/{{id}}" class="active">Dashboard</a></li>
+            <li><a href="/course/{{id}}">Courses</a></li>
+            <li><a href="/enrollment/{{id}}">Enroll</a></li>
+            <li><a href="/course/registration/{{id}}">Course Registraion</a></li>
+          </ul>
+        </nav>
+      </aside>
+
+      <!-- Main Content -->
+      <main>
+        <header>
+          <h1>Welcome back, Student!</h1>
+          <div class="user-profile">
+            <img src="https://via.placeholder.com/50" alt="User" />
+             <div>
+              <span>{{name}}</span>
+              <br>
+              <span>{{id}}</span>
+            </div>
+          </div>
+        </header>
+
+        {{! course registration }}
+        <div>
+          <div class="form-container">
+            <form action="/course" method="post">
+              <h2>Course Registration</h2>
+
+              <!-- Personal Information Section -->
+              <div class="form-group">
+                <label for="students">Student ID</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="students"
+                  value="{{id}}"
+                  placeholder="Enter your name"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Enter your name"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Enter your email"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Registration Number</label>
+                <input
+                  type="text"
+                  id="phone"
+                  name="registrationNumber"
+                  placeholder="Enter your phone number"
+                  required
+                />
+              </div>
+
+              <!-- Course Selection Section -->
+              <div class="form-group">
+                <label for="courseCode">Select Course</label>
+                <select id="course" name="courseCode" required>
+                  <option value="" disabled selected>Select your course</option>
+                  <option value="web-development">Web Development</option>
+                  <option value="data-science">Data Science</option>
+                  <option value="graphic-design">Graphic Design</option>
+                  <option value="ai-ml">Artificial Intelligence & Machine
+                    Learning</option>
+                </select>
+              </div>
+
+              <!-- Course Duration Section -->
+              <div class="form-group">
+                <label for="duration">Course Duration</label>
+                <select id="duration" name="duration" required>
+                  <option value="" disabled selected>Select duration</option>
+                  <option value="3-months">3 Months</option>
+                  <option value="6-months">6 Months</option>
+                  <option value="12-months">12 Months</option>
+                </select>
+              </div>
+
+              <!-- Submit Button -->
+              <button type="submit">Register</button>
+            </form>
+          </div>
+        </div>
+
+      </main>
+    </div>
+  </body>
+</html>

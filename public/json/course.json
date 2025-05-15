@@ -1,0 +1,24 @@
+[
+    {
+        "image": "../images/webdev.png",
+        "title": "web-dev",
+        "price": "$169",
+        "details": "Web Design",
+        "description": "Learn the fundamentals of HTML, CSS, JavaScript, and modern web development techniques to build responsive and interactive websites"
+    },
+    {
+        "image": "../images/cyber.jpeg",
+        "title": "cyber-security",
+        "price": "$169",
+        "details": "Networking",
+        "description": "Cybersecurity is the practice of protecting computer systems, networks, and data from digital attacks, unauthorized access, and damage."
+    },
+    {
+        "image": "../images/UI.png",
+        "title": "UI/UX",
+        "price": "$169",
+        "details": "Design",
+        "description": "UI (User Interface) and UX (User Experience) are key components of digital design focused on improving how users interact with products."
+    }
+    
+]

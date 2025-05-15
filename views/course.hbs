@@ -1,0 +1,68 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-Learning Dashboard</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="logo">
+          <h2>E-Learning</h2>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="/dashboard/{{id}}" class="active">Dashboard</a></li>
+            <li><a href="/course/{{id}}">Courses</a></li>
+            <li><a href="/course/registration/{{id}}">Course Registraion</a></li>
+            <li><a href="/enrollment/{{id}}">Enroll</a></li>
+
+          </ul>
+        </nav>
+      </aside>
+
+      <!-- Main Content -->
+      <main>
+        <header>
+          <h1>Welcome back, Students</h1>
+          <div class="user-profile">
+            <img src="https://via.placeholder.com/50" alt="User" />
+            <div>
+              <span>{{name}}</span>
+              <br />
+              <span>{{id}}</span>
+            </div>
+          </div>
+        </header>
+
+        {{! course registration }}
+        <div class="card-container">
+          {{! dynamic }}
+        </div>
+        <div class="card-container">
+          {{#each post}}
+            <div class="course-card">
+            <img
+                src="/images/CS.jpg"
+                alt="Course Image"
+                class="course-image"
+              />
+              <div class="course-content">
+                <h3>{{this.coursename}}</h3>
+                <p>{{this.description}}</p>
+                <p>Course Code:{{this.courseCode}}</p>
+                <button><a class="" href="http://localhost:4000/access/?course={{this.coursename}}">Take Lesson</a></button>
+              </div>
+          </div>
+          {{/each}}
+          
+        </div>
+
+      </main>
+    </div>
+
+    <script src="/js/script.js"></script>
+  </body>
+</html>

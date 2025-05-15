@@ -1,0 +1,10 @@
+[
+    {
+        "title": "Web Development",
+        "content": "lorem ipsum dolor sit amet",
+        "timeSpan": "2 hours",
+        "teacher": "web dev simplified",
+        "availableSeat": 30,
+        "src": "https://www.youtube.com/embed/P9z_0_weSYE?si=ic9vHlaa2E9V9kAd"
+    }
+]
